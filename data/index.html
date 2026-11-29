@@ -26,14 +26,16 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&display=swap">
-<link rel="stylesheet" href="/assets/styles.css?v=4eb1c0a4">
+<link rel="stylesheet" href="/assets/styles.css?v=4b503c8b">
+<script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <div class="wrap">
     <a class="brand" href="/"><img src="/assets/logo-primary.svg" alt="playtrail home" width="128" height="49"></a>
-    <nav class="nav" aria-label="Main">
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu"><span></span><span></span><span></span></button>
+    <nav class="nav" id="main-nav" aria-label="Main">
       <a href="/how/">How it works</a>
       <a href="/data/" aria-current=&quot;page&quot;>Data &amp; AI</a>
       <a href="/about/">About</a>
@@ -93,5 +95,12 @@
     </div>
   </div>
 </footer>
+<script>
+(function(){var h=document.querySelector('.top'),b=h&&h.querySelector('.menu-btn');if(!b)return;
+function set(o){h.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Open menu')}
+b.addEventListener('click',function(){set(!h.classList.contains('open'))});
+h.querySelectorAll('.nav a').forEach(function(a){a.addEventListener('click',function(){set(false)})});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});})();
+</script>
 </body>
 </html>
