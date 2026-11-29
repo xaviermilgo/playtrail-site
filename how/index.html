@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How it works · PlayTrail</title>
+<meta name="description" content="How PlayTrail hears a song on the radio, proves the play, finds songs nobody has catalogued, and helps artists use the law to claim what they&#x27;re owed.">
+<meta name="theme-color" content="#ffffff">
+<link rel="canonical" href="https://getplaytrail.org/how/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PlayTrail">
+<meta property="og:title" content="How it works · PlayTrail">
+<meta property="og:description" content="How PlayTrail hears a song on the radio, proves the play, finds songs nobody has catalogued, and helps artists use the law to claim what they&#x27;re owed.">
+<meta property="og:url" content="https://getplaytrail.org/how/">
+<meta property="og:image" content="https://getplaytrail.org/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="PlayTrail: Know your rights. Prove your plays. Claim what you are owed.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How it works · PlayTrail">
+<meta name="twitter:description" content="How PlayTrail hears a song on the radio, proves the play, finds songs nobody has catalogued, and helps artists use the law to claim what they&#x27;re owed.">
+<meta name="twitter:image" content="https://getplaytrail.org/assets/og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600&family=Space+Grotesk:wght@600;700&display=swap">
+<link rel="stylesheet" href="/assets/styles.css?v=f5c37c41">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="32" fill="#13241C"/><g fill="#F6F2E8" opacity=".55"><circle cx="61.20" cy="32.00" r="1.9"/><circle cx="57.29" cy="46.60" r="1.9"/><circle cx="46.60" cy="57.29" r="1.9"/><circle cx="32.00" cy="61.20" r="1.9"/><circle cx="17.40" cy="57.29" r="1.9"/><circle cx="6.71" cy="46.60" r="1.9"/><circle cx="2.80" cy="32.00" r="1.9"/><circle cx="6.71" cy="17.40" r="1.9"/><circle cx="17.40" cy="6.71" r="1.9"/><circle cx="32.00" cy="2.80" r="1.9"/><circle cx="46.60" cy="6.71" r="1.9"/><circle cx="57.29" cy="17.40" r="1.9"/></g><circle cx="32" cy="32" r="24" fill="none" stroke="#F6F2E8" stroke-width="4"/><g fill="none" stroke="#E3A72F" stroke-width="4" stroke-linecap="round"><path d="M37.5 22.47 A11 11 0 0 1 41.53 37.5"/><path d="M41 16.41 A18 18 0 0 1 47.59 41"/></g><circle cx="32" cy="32" r="5" fill="#E3A72F"/></svg><span>PlayTrail</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="/how/" aria-current=&quot;page&quot;>How it works</a>
+      <a href="/data/">Data &amp; AI</a>
+      <a href="/about/">About</a>
+      <a class="nav-cta" href="https://getplaytrail.com">Try the guide</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<style>
+.how-step{padding:2.5rem 0;border-bottom:1px solid #D6CFBC}
+.how-step:nth-child(even){background:var(--paper)}
+.how-grid{display:grid;gap:1.5rem;align-items:center}
+@media(min-width:52rem){.how-grid{grid-template-columns:1fr 1fr}}
+.step-n{display:inline-block;font:700 .85rem/1 var(--head);background:var(--amber);color:var(--dark);border-radius:99px;padding:.35rem .7rem;margin-bottom:.8rem}
+.fig{background:var(--dark);border-radius:.8rem;padding:1rem;color:var(--light)}
+.fig svg{display:block;width:100%;height:auto}
+.fig .cap{font-size:.85rem;color:#C9D6CD;margin:.6rem 0 0}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.8rem}
+@keyframes rise{0%,10%{transform:scaleY(.15)}50%{transform:scaleY(1)}90%,100%{transform:scaleY(.15)}}
+.wv rect{transform-origin:center;transform-box:fill-box;animation:rise 2.4s ease-in-out infinite}
+@keyframes blink{0%,100%{opacity:.25}50%{opacity:1}}
+.cells rect{animation:blink 3s ease-in-out infinite}
+@keyframes grow{0%{transform:scaleY(0)}60%,100%{transform:scaleY(1)}}
+.votes rect{transform-origin:bottom;transform-box:fill-box;animation:grow 2.5s ease-out infinite alternate}
+@keyframes sweep{0%{transform:translateX(0)}100%{transform:translateX(560px)}}
+.sweep{animation:sweep 6s linear infinite}
+@media (prefers-reduced-motion:reduce){.wv rect,.cells rect,.votes rect,.sweep{animation:none}}
+.chat{display:grid;gap:.6rem}
+.bubble{border-radius:.8rem;padding:.7rem .9rem;max-width:36rem;font-size:.95rem}
+.bubble.me{background:var(--amber);color:var(--dark);justify-self:end}
+.bubble.ai{background:var(--light);color:var(--ink);border:1px solid #D6CFBC}
+.bubble .cite{display:inline-block;font:600 .75rem/1.2 var(--head);background:var(--paper);border-radius:4px;padding:.1rem .35rem;margin:.1rem 0}
+.bubble .draft{display:block;margin-top:.5rem;font-size:.8rem;color:var(--red);font-weight:600}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));gap:.8rem;margin:1rem 0}
+.facts div{border-top:3px solid var(--amber);padding-top:.4rem}
+.facts b{display:block;font:700 1.6rem/1.1 var(--head)}
+.facts span{font-size:.85rem;color:var(--muted)}
+.cta-row{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1rem}
+.btn-a{display:inline-block;background:var(--amber);color:var(--dark);font:600 1rem/1 var(--head);padding:.85rem 1.2rem;border-radius:.5rem;text-decoration:none}
+.btn-a:hover{color:var(--dark);filter:brightness(1.05)}
+</style>
+<div class="page-hero">
+  <div class="wrap">
+    <p class="eyebrow">How it works</p>
+    <h1>Your rights, explained. Your plays, proven. Your claim, ready.</h1>
+    <p class="lede" style="max-width:40rem">PlayTrail is an AI guide to your rights as a musician, backed by proof of your radio plays. First, what the guide does for you. Then how we build the evidence behind it.</p>
+  </div>
+</div>
+<section class="how-step">
+  <div class="wrap how-grid">
+    <div>
+      <span class="step-n">1 · Ask</span>
+      <h2>Start with your question, in your language</h2>
+      <p>The guide answers in English, Kiswahili or Sheng. It works from a reviewed library of Kenyan sources: the Copyright Act, the collecting-society regulations, and dated notices from the Kenya Copyright Board (KECOBO). It cites the section it relies on, and says when it isn&rsquo;t sure.</p>
+      <p>Ask it about a contract before you sign, how to register your works, what to do when your song is used without permission, or why a payout looks wrong. It can read your contract or royalty statement, compare a statement with your play evidence, and draft a registration, an enquiry, a claim or a complaint. Every draft is marked for review: a trained person checks it before it&rsquo;s filed, and disputes go to an advocate, a legal-aid clinic or KECOBO.</p>
+    </div>
+    <div class="chat" aria-label="Example conversation with a fictitious artist">
+      <div class="bubble me">Ngoma yangu inachezwa sana radio lakini malipo ni kidogo. Nifanye nini?</div>
+      <div class="bubble ai">Your evidence shows 15 plays on three stations. Here are the usual steps (general information, not legal advice):<br>
+        1. Register your works with the National Rights Registry. <span class="cite">Copyright Act s.22</span><br>
+        2. Ask your society for a statement and its distribution rules. <span class="cite">CMO Regulations 2020, reg. 22</span><br>
+        3. Compare the statement with your play evidence.
+        <span class="draft">Draft enquiry letter ready · a trained reviewer checks it before it is sent</span></div>
+      <p style="font-size:.8rem;margin:0;color:var(--muted)">Example with a fictitious artist (&ldquo;Amani K.&rdquo;).</p>
+    </div>
+  </div>
+</section>
+<section class="how-step">
+  <div class="wrap how-grid">
+    <div>
+      <span class="step-n">2 · Prove: listen</span>
+      <h2>We record the radio, and keep only a fingerprint</h2>
+      <p>Stations heard in Nairobi are recorded around the clock. Each second of sound becomes about eight small numbers that describe its pitch pattern: a fingerprint. Ten seconds of fingerprint is about 320 bytes, hundreds of times smaller than the audio.</p>
+      <p>The fingerprint can recognise a song, but you can&rsquo;t turn it back into sound. We never publish or share broadcasts, and we never identify callers.</p>
+    </div>
+    <div class="fig" role="img" aria-label="A radio waveform turning into a grid of fingerprint codes">
+      <svg viewBox="0 0 560 220">
+        <g class="wv" fill="#E3A72F">
+          <rect x="10" y="40" width="10" height="80" rx="4" style="animation-delay:0s"/><rect x="28" y="20" width="10" height="120" rx="4" style="animation-delay:.2s"/><rect x="46" y="50" width="10" height="60" rx="4" style="animation-delay:.4s"/><rect x="64" y="30" width="10" height="100" rx="4" style="animation-delay:.1s"/><rect x="82" y="45" width="10" height="70" rx="4" style="animation-delay:.3s"/><rect x="100" y="15" width="10" height="130" rx="4" style="animation-delay:.5s"/><rect x="118" y="40" width="10" height="80" rx="4" style="animation-delay:.15s"/><rect x="136" y="55" width="10" height="50" rx="4" style="animation-delay:.35s"/><rect x="154" y="25" width="10" height="110" rx="4" style="animation-delay:.25s"/><rect x="172" y="45" width="10" height="70" rx="4" style="animation-delay:.45s"/>
+        </g>
+        <path d="M200 80 h60" stroke="#C9D6CD" stroke-width="3" marker-end="url(#ar)"/>
+        <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#C9D6CD"/></marker></defs>
+        <g class="cells" fill="#E3A72F">
+          <rect x="280" y="30" width="22" height="22" rx="3"/><rect x="306" y="30" width="22" height="22" rx="3" style="animation-delay:.3s"/><rect x="332" y="30" width="22" height="22" rx="3" style="animation-delay:.6s"/><rect x="358" y="30" width="22" height="22" rx="3" style="animation-delay:.9s"/><rect x="384" y="30" width="22" height="22" rx="3" style="animation-delay:1.2s"/><rect x="410" y="30" width="22" height="22" rx="3" style="animation-delay:1.5s"/><rect x="436" y="30" width="22" height="22" rx="3" style="animation-delay:1.8s"/><rect x="462" y="30" width="22" height="22" rx="3" style="animation-delay:2.1s"/>
+          <rect x="280" y="58" width="22" height="22" rx="3" style="animation-delay:.2s"/><rect x="306" y="58" width="22" height="22" rx="3" style="animation-delay:.5s"/><rect x="332" y="58" width="22" height="22" rx="3" style="animation-delay:.8s"/><rect x="358" y="58" width="22" height="22" rx="3" style="animation-delay:1.1s"/><rect x="384" y="58" width="22" height="22" rx="3" style="animation-delay:1.4s"/><rect x="410" y="58" width="22" height="22" rx="3" style="animation-delay:1.7s"/><rect x="436" y="58" width="22" height="22" rx="3" style="animation-delay:2s"/><rect x="462" y="58" width="22" height="22" rx="3" style="animation-delay:2.3s"/>
+          <rect x="280" y="86" width="22" height="22" rx="3" style="animation-delay:.4s"/><rect x="306" y="86" width="22" height="22" rx="3" style="animation-delay:.7s"/><rect x="332" y="86" width="22" height="22" rx="3" style="animation-delay:1s"/><rect x="358" y="86" width="22" height="22" rx="3" style="animation-delay:1.3s"/><rect x="384" y="86" width="22" height="22" rx="3" style="animation-delay:1.6s"/><rect x="410" y="86" width="22" height="22" rx="3" style="animation-delay:1.9s"/><rect x="436" y="86" width="22" height="22" rx="3" style="animation-delay:2.2s"/><rect x="462" y="86" width="22" height="22" rx="3" style="animation-delay:2.5s"/>
+        </g>
+        <text x="10" y="180" fill="#C9D6CD" font-size="15" font-family="Public Sans,sans-serif">Radio audio</text>
+        <text x="280" y="180" fill="#C9D6CD" font-size="15" font-family="Public Sans,sans-serif">Fingerprint: ~8 codes a second</text>
+        <text x="280" y="202" fill="#E3A72F" font-size="13" font-family="ui-monospace,monospace">0x3fa2c107 0x3fa2c907 …</text>
+      </svg>
+    </div>
+  </div>
+</section>
+<section class="how-step">
+  <div class="wrap how-grid">
+    <div>
+      <span class="step-n">3 · Prove: recognise</span>
+      <h2>A song is named when its fingerprint lines up</h2>
+      <p>Every artist&rsquo;s songs are fingerprinted too. We look up each radio fingerprint code in one big index. When a song really played, its matching codes all point to the same moment, so the votes pile up in one place. Chance matches scatter.</p>
+      <p>That pile of votes is the evidence. Each play is logged with station, date and time, the song, and how many seconds matched, and anyone can re-check it against the stored fingerprint.</p>
+    </div>
+    <div class="fig" role="img" aria-label="Vote counts for possible start times: one tall bar where the song really played">
+      <svg viewBox="0 0 560 220">
+        <g class="votes">
+          <rect x="20" y="150" width="26" height="20" fill="#5B6E63"/><rect x="56" y="140" width="26" height="30" fill="#5B6E63" style="animation-delay:.2s"/><rect x="92" y="155" width="26" height="15" fill="#5B6E63" style="animation-delay:.4s"/><rect x="128" y="145" width="26" height="25" fill="#5B6E63" style="animation-delay:.1s"/>
+          <rect x="164" y="20" width="26" height="150" fill="#E3A72F" style="animation-delay:.3s"/>
+          <rect x="200" y="150" width="26" height="20" fill="#5B6E63" style="animation-delay:.5s"/><rect x="236" y="142" width="26" height="28" fill="#5B6E63"/><rect x="272" y="156" width="26" height="14" fill="#5B6E63" style="animation-delay:.2s"/><rect x="308" y="148" width="26" height="22" fill="#5B6E63" style="animation-delay:.4s"/><rect x="344" y="152" width="26" height="18" fill="#5B6E63" style="animation-delay:.1s"/>
+        </g>
+        <line x1="10" y1="170" x2="390" y2="170" stroke="#C9D6CD"/>
+        <text x="10" y="195" fill="#C9D6CD" font-size="14" font-family="Public Sans,sans-serif">Possible start times for one song</text>
+        <rect x="405" y="40" width="145" height="110" rx="8" fill="#F6F2E8"/>
+        <text x="417" y="66" fill="#13241C" font-size="14" font-weight="700" font-family="Space Grotesk,sans-serif">Play found</text>
+        <text x="417" y="88" fill="#13241C" font-size="12" font-family="Public Sans,sans-serif">Station · date · time</text>
+        <text x="417" y="106" fill="#13241C" font-size="12" font-family="Public Sans,sans-serif">Song · 26 s matched</text>
+        <text x="417" y="128" fill="#8A5A00" font-size="12" font-family="Public Sans,sans-serif">Re-checkable ✓</text>
+      </svg>
+    </div>
+  </div>
+</section>
+<section class="how-step">
+  <div class="wrap how-grid">
+    <div>
+      <span class="step-n">4 · Prove: look back</span>
+      <h2>Adding an artist searches everything already recorded</h2>
+      <p>Because the radio side is indexed too, a newly registered artist&rsquo;s songs are matched against every past broadcast in seconds, without processing any audio again. An artist who joins today can see plays from weeks ago.</p>
+      <div class="facts">
+        <div><b>3 s</b><span>to re-check 5,584 catalogue songs against 10 days of radio</span></div>
+        <div><b>+18</b><span>past plays found by adding two artists this weekend</span></div>
+        <div><b>0</b><span>hours of audio reprocessed</span></div>
+      </div>
+    </div>
+    <div class="fig" role="img" aria-label="A new artist's songs sweeping across a timeline of past broadcasts and lighting up earlier plays">
+      <svg viewBox="0 0 560 200">
+        <rect x="0" y="70" width="560" height="40" rx="6" fill="#1E3429"/>
+        <g fill="#5B6E63"><rect x="30" y="78" width="6" height="24"/><rect x="95" y="78" width="6" height="24"/><rect x="170" y="78" width="6" height="24"/><rect x="260" y="78" width="6" height="24"/><rect x="330" y="78" width="6" height="24"/><rect x="420" y="78" width="6" height="24"/><rect x="500" y="78" width="6" height="24"/></g>
+        <g fill="#E3A72F"><rect x="120" y="74" width="10" height="32" rx="2"/><rect x="290" y="74" width="10" height="32" rx="2"/><rect x="455" y="74" width="10" height="32" rx="2"/></g>
+        <g class="sweep"><rect x="-4" y="60" width="4" height="60" fill="#F6F2E8" opacity=".8"/></g>
+        <text x="0" y="50" fill="#C9D6CD" font-size="14" font-family="Public Sans,sans-serif">Stored fingerprints of past broadcasts</text>
+        <text x="0" y="140" fill="#E3A72F" font-size="14" font-family="Public Sans,sans-serif">New artist&#8217;s earlier plays, found</text>
+      </svg>
+    </div>
+  </div>
+</section>
+<section class="how-step">
+  <div class="wrap how-grid">
+    <div>
+      <span class="step-n">5 · Grow: discover</span>
+      <h2>The radio tells us which songs to add next</h2>
+      <p>Most songs on Kenyan radio aren&rsquo;t in any catalogue. So we also match the radio against itself: anything that airs again and again is found, whoever sang it. Filters set aside ads, jingles and scheduled programme beds, and the most-played unknown tracks go to a person to listen to and name.</p>
+      <p>In ten days of ten talk-heavy stations, this found about 2,400 repeating song-like tracks we haven&rsquo;t named yet. That&rsquo;s the queue for growing the catalogue, ranked by how often each one actually airs.</p>
+    </div>
+    <div class="fig">
+      <svg viewBox="0 0 560 200" role="img" aria-label="Unidentified repeating tracks ranked by plays">
+        <g font-family="Public Sans,sans-serif" font-size="13" fill="#C9D6CD">
+          <text x="0" y="24">Unknown track A</text><rect x="150" y="12" width="380" height="16" rx="3" fill="#E3A72F"/>
+          <text x="0" y="58">Unknown track B</text><rect x="150" y="46" width="300" height="16" rx="3" fill="#E3A72F"/>
+          <text x="0" y="92">Unknown track C</text><rect x="150" y="80" width="268" height="16" rx="3" fill="#E3A72F"/>
+          <text x="0" y="126">Ad break (set aside)</text><rect x="150" y="114" width="250" height="16" rx="3" fill="#5B6E63"/>
+          <text x="0" y="160">Unknown track D</text><rect x="150" y="148" width="190" height="16" rx="3" fill="#E3A72F"/>
+          <text x="0" y="194" fill="#E3A72F">→ a person listens, names the artist, step 3 finds the past plays</text>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+<section class="how-step">
+  <div class="wrap">
+    <span class="step-n">Safeguards</span>
+    <h2>How we keep it honest</h2>
+    <div class="how-grid" style="align-items:start">
+      <ul class="ticks">
+        <li><strong>Legal information, not legal advice.</strong> A person reviews every claim before it&rsquo;s filed.</li>
+        <li><strong>Tested before artists rely on it.</strong> The guide scores 85% on our first 27-question legal test set. Our bar for the pilot is 95%, checked by an advocate, in all three languages.</li>
+        <li><strong>Evidence you can check.</strong> Every play carries a reference to re-check it. People audit samples, and we&rsquo;ll publish error rates.</li>
+      </ul>
+      <ul class="ticks">
+        <li><strong>Facts about plays, never the audio.</strong> We keep fingerprints, not broadcasts, and never identify callers.</li>
+        <li><strong>Your data is yours.</strong> Statements and contracts are used only with your consent and can be deleted. Codigo Labs is registered with Kenya&rsquo;s Data Protection Commissioner.</li>
+        <li><strong>Free for artists.</strong> We don&rsquo;t collect royalties or take a share. Software built with grant funds will be open source.</li>
+      </ul>
+    </div>
+    <div class="cta-row">
+      <a class="btn-a" href="https://getplaytrail.com">Try the demo</a>
+      <a href="/data/" style="align-self:center">How we handle data and AI →</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div>
+      <a class="brand" href="/"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="32" fill="#13241C"/><g fill="#F6F2E8" opacity=".55"><circle cx="61.20" cy="32.00" r="1.9"/><circle cx="57.29" cy="46.60" r="1.9"/><circle cx="46.60" cy="57.29" r="1.9"/><circle cx="32.00" cy="61.20" r="1.9"/><circle cx="17.40" cy="57.29" r="1.9"/><circle cx="6.71" cy="46.60" r="1.9"/><circle cx="2.80" cy="32.00" r="1.9"/><circle cx="6.71" cy="17.40" r="1.9"/><circle cx="17.40" cy="6.71" r="1.9"/><circle cx="32.00" cy="2.80" r="1.9"/><circle cx="46.60" cy="6.71" r="1.9"/><circle cx="57.29" cy="17.40" r="1.9"/></g><circle cx="32" cy="32" r="24" fill="none" stroke="#F6F2E8" stroke-width="4"/><g fill="none" stroke="#E3A72F" stroke-width="4" stroke-linecap="round"><path d="M37.5 22.47 A11 11 0 0 1 41.53 37.5"/><path d="M41 16.41 A18 18 0 0 1 47.59 41"/></g><circle cx="32" cy="32" r="5" fill="#E3A72F"/></svg><span>PlayTrail</span></a>
+      <p style="margin:.6rem 0 0">A free service for Nairobi musicians, built by Codigo Labs with Nairobi City County.<br>Legal information, not legal advice.</p>
+    </div>
+    <div>
+      <a href="/data/">How we handle data and AI</a> &middot; <a href="/about/">About</a> &middot; <a href="mailto:[contact]">[contact]</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
