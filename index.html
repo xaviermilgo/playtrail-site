@@ -26,7 +26,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&display=swap">
-<link rel="stylesheet" href="/assets/styles.css?v=4b503c8b">
+<link rel="stylesheet" href="/assets/styles.css?v=a48dcba4">
 <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
@@ -69,24 +69,49 @@
     <p class="kicker">What is at stake</p>
     <h2>The Law Protects Your Music. The Money Rarely Arrives.</h2>
     <p class="intro">Kenyan radio pays to play music, and the Copyright Act says that money belongs to the people who made it. Here is what reaches them.</p>
-    <div class="grid three">
-      <div class="card">
-        <span class="stat">&lt;10%</span>
-        <p>of the royalties due to Kenyan artists in 2023 reached them: about KSh 26 million paid out, against KSh 180 million due.</p>
-        <span class="src"><b>Source</b>KECOBO, reported by Music In Africa, 22 Feb 2024</span>
+    <div class="grid three stats">
+      <div class="card statcard">
+        <span class="stat">1 in 10</span>
+        <p class="stat-sub">shillings collected for artists in 2023 actually reached them.</p>
+        <div class="viz-row">
+          <svg class="viz donut" viewBox="0 0 140 140" role="img" aria-label="KSh 26 million of KSh 250 million reached artists in 2023; the law requires at least 70 percent.">
+            <circle cx="70" cy="70" r="42" fill="none" stroke="var(--peach)" stroke-width="20"/>
+            <circle cx="70" cy="70" r="42" fill="none" stroke="var(--orange)" stroke-width="20" stroke-dasharray="27.4 263.9" transform="rotate(-90 70 70)"/>
+            <path d="M70 15 A55 55 0 1 1 17.7 87.0" fill="none" stroke="var(--ink)" stroke-width="2" stroke-dasharray="2 4" stroke-linecap="round"/>
+            <circle cx="17.7" cy="87.0" r="3.5" fill="var(--ink)"/>
+          </svg>
+          <ul class="legend">
+            <li><i style="background:var(--orange)"></i><span><b>KSh 26M</b> paid to artists</span></li>
+            <li><i style="background:var(--peach)"></i><span><b>KSh 250M</b> collected</span></li>
+            <li><i class="dot"></i><span><b>70%</b> the law requires</span></li>
+          </ul>
+        </div>
+        <a class="src" href="https://musicinafrica.net/magazine/kenyan-artists-paid-less-10-royalties-2023-kecobo/" target="_blank" rel="noopener">Source: KECOBO figures, Music In Africa, 22 Feb 2024 &rarr;</a>
       </div>
-      <div class="card">
-        <span class="stat">KSh 2,530</span>
-        <p>is what the music society sent Khaligraph Jones, one of Kenya&rsquo;s best-known rappers, in a single payout round.</p>
-        <span class="src"><b>Source</b>The Standard</span>
+      <div class="card statcard">
+        <span class="stat">10&times;</span>
+        <p class="stat-sub">more paid to the band Elani, for the same year of airplay, once they pushed back.</p>
+        <div class="viz-row bars">
+          <div class="hbar"><span class="hbar-l">First payment</span><span class="hbar-t"><i style="width:9.4%"></i></span><b>KES 31,000</b></div>
+          <div class="hbar"><span class="hbar-l">After they complained</span><span class="hbar-t"><i style="width:100%"></i></span><b>KES 331,000</b></div>
+          <p class="viz-note">The society admitted it had not monitored their songs for a period.</p>
+        </div>
+        <a class="src" href="https://musicinafrica.net/magazine/kenyan-band-elani-slams-copyright-society-over-royalty-disparity" target="_blank" rel="noopener">Source: Music In Africa, 14 Jan 2016 &rarr;</a>
       </div>
-      <div class="card">
-        <span class="stat">1 Jul 2026</span>
-        <p>KECOBO suspended KAMP&rsquo;s licence over royalty mismanagement. Royalties collected since are held, not paid out.</p>
-        <span class="src"><b>Source</b>Citizen Digital, 2 Jul 2026; Kenyans.co.ke, 14 Jul 2026</span>
+      <div class="card statcard">
+        <span class="stat">11</span>
+        <p class="stat-sub">licence actions and court rulings against the music collecting societies since 2021.</p>
+        <div class="viz-row stack">
+          <svg class="viz yearbars" viewBox="0 0 262 132" role="img" aria-label="By year: 2021, 1 licence action; 2024, 1; 2025, 2 licence actions and 3 rulings; 2026, 1 licence action and 3 rulings."><rect x="10" y="96" width="22" height="14" rx="5" fill="var(--orange)"/><text x="21.0" y="128" text-anchor="middle" class="viz-small">&rsquo;21</text><rect x="52" y="109" width="22" height="3" rx="1.5" fill="var(--rule)"/><text x="63.0" y="128" text-anchor="middle" class="viz-small">&rsquo;22</text><rect x="94" y="109" width="22" height="3" rx="1.5" fill="var(--rule)"/><text x="105.0" y="128" text-anchor="middle" class="viz-small">&rsquo;23</text><rect x="136" y="96" width="22" height="14" rx="5" fill="var(--orange)"/><text x="147.0" y="128" text-anchor="middle" class="viz-small">&rsquo;24</text><rect x="178" y="80" width="22" height="30" rx="5" fill="var(--orange)"/><rect x="178" y="32" width="22" height="46" rx="5" fill="var(--ink)"/><text x="189.0" y="128" text-anchor="middle" class="viz-small">&rsquo;25</text><rect x="220" y="96" width="22" height="14" rx="5" fill="var(--orange)"/><rect x="220" y="48" width="22" height="46" rx="5" fill="var(--ink)"/><text x="231.0" y="128" text-anchor="middle" class="viz-small">&rsquo;26</text></svg>
+          <ul class="legend">
+            <li><i style="background:var(--orange)"></i><span><b>5</b> KECOBO licence actions</span></li>
+            <li><i style="background:var(--ink)"></i><span><b>6</b> court and tribunal rulings</span></li>
+          </ul>
+        </div>
+        <details class="evlist"><summary>See all 11, with sources</summary><ol><li><span>2021-08-24</span> KECOBO revokes the licences of KAMP, PRISK and MCSK. <a href="https://copyright.go.ke/media-center/news-updates/kecobo-deregisters-kamp-prisk-mcsk" target="_blank" rel="noopener">Kenya Copyright Board &rarr;</a></li><li><span>2024-05-08</span> KECOBO orders all collecting societies to stop operating. <a href="https://www.the-star.co.ke/siasa/2024-05-08-kecobo-suspends-operations-of-cmos-pending-licence-renewal" target="_blank" rel="noopener">The Star &rarr;</a></li><li><span>2025-06-16</span> KECOBO withholds MCSK&#x27;s licence. <a href="https://www.tnx.africa/amp/news/article/2001522125/kamp-bounces-back-as-copyright-board-denies-mcsk-operating-licence" target="_blank" rel="noopener">TNX Africa &rarr;</a></li><li><span>2025-10-14</span> KECOBO rejects MCSK&#x27;s renewal. <a href="https://www.pulse.co.ke/story/mcsk-kecobo-royalty-collection-row-timeline-2026021512444781360" target="_blank" rel="noopener">Pulse Kenya &rarr;</a></li><li><span>2025-10-31</span> Copyright Tribunal lifts the order letting MCSK operate. <a href="https://www.pulse.co.ke/story/mcsk-kecobo-royalty-collection-row-timeline-2026021512444781360" target="_blank" rel="noopener">Pulse Kenya &rarr;</a></li><li><span>2025-11-17</span> Copyright Tribunal dismisses MCSK&#x27;s appeal. <a href="https://eastleighvoice.co.ke/news/392387/high-court-blocks-mcsk-from-collecting-royalties-after-kecobo-licence-dispute" target="_blank" rel="noopener">The Eastleigh Voice &rarr;</a></li><li><span>2025-12-15</span> High Court declines to stay the Tribunal decision. <a href="https://www.pulse.co.ke/story/mcsk-kecobo-royalty-collection-row-timeline-2026021512444781360" target="_blank" rel="noopener">Pulse Kenya &rarr;</a></li><li><span>2026-01-23</span> High Court strikes out the MCSK members&#x27; petition. <a href="https://www.the-star.co.ke/news/2026-01-23-court-upholds-kecobos-decision-not-to-renew-mcsks-licence" target="_blank" rel="noopener">The Star &rarr;</a></li><li><span>2026-02-13</span> High Court bars MCSK from collecting royalties. <a href="https://www.kenyans.co.ke/news/120793-high-court-orders-mcsk-stop-collecting-royalties" target="_blank" rel="noopener">Kenyans.co.ke &rarr;</a></li><li><span>2026-07-01</span> KECOBO suspends KAMP&#x27;s licence for 90 days. <a href="https://citizen.digital/article/kecobo-suspends-kamp-licence-for-90-days-over-royalty-mismanagement-n385664" target="_blank" rel="noopener">Citizen Digital &rarr;</a></li><li><span>2026-08-21</span> High Court bars MCSK pending its appeal. <a href="https://eastleighvoice.co.ke/news/392387/high-court-blocks-mcsk-from-collecting-royalties-after-kecobo-licence-dispute" target="_blank" rel="noopener">The Eastleigh Voice &rarr;</a></li></ol></details>
       </div>
     </div>
-    <h3 class="sub">The People Behind The Numbers</h3>
+    <h3 class="sub">The Artists Feel The Pain</h3>
     <div class="grid three">
       <figure class="story">
         <blockquote>&ldquo;Unfortunately, I have not received any money.&rdquo;</blockquote>
@@ -117,41 +142,44 @@
 </section>
 <section id="product">
   <div class="wrap">
-    <p class="kicker">How it works</p>
-    <h2>One Guide That Knows The Law, The News And Your Airplay</h2>
-    <p class="intro">The guide answers from three things at once: Kenya&rsquo;s copyright law, the latest notices from the regulator and the collecting societies, and nearly 80 radio stations tracked in parallel, so it can show you exactly when your music played.</p>
-    <div class="trio">
-      <div class="pane you">
-        <p class="pane-h"><span class="dot"></span>The musician<span class="ex">Example</span></p>
-        <div class="who"><b>Amani K.</b><span>Musician, Nairobi</span></div>
-        <p class="lbl">Shares their work</p>
-        <div class="item"><i>♪</i>Pole Pole Love <em>registered</em></div>
-        <div class="item"><i>♪</i>Mtaa Wangu <em>registered</em></div>
-        <div class="item"><i>▤</i>Label contract.pdf</div>
-        <div class="item"><i>▤</i>Royalty statement (photo)</div>
+    <p class="kicker">Our solution</p>
+    <h2>A Legal Guide For Artists, With Radio Play Time Evidence</h2>
+    <p class="intro">Ask about your royalties in plain language. The guide answers from Kenyan law, the latest rulings and your own radio plays, and shows you where every part of the answer came from.</p>
+    <figure class="solution-video">
+      <video autoplay muted loop playsinline preload="metadata" poster="/assets/solution-poster.jpg" width="1280" height="880" aria-label="How the guide works: you share your songs and royalty statement; the guide reads the law, the latest rulings and your airplay; every answer shows its sources; a legal reviewer checks every claim before it is sent. Example with a fictitious artist.">
+        <source src="/assets/solution.webm" type="video/webm">
+        <source src="/assets/solution.mp4" type="video/mp4">
+      </video>
+    </figure>
+    <div class="grid three steps3">
+      <div class="card step3">
+        <span class="step3-n">1</span>
+        <h3>What You Share</h3>
+        <ul class="ticks">
+          <li>The songs you own or co-own</li>
+          <li>Your royalty statement, even a phone photo</li>
+        </ul>
       </div>
-      <div class="pane chat">
-        <p class="pane-h"><span class="dot"></span>The conversation<span class="ex">Example</span></p>
-        <div class="msg me">Wimbo yangu inachezwa sana radio lakini malipo ni kidogo. Nifanye nini?</div>
-        <div class="msg ai">You have <b>15 plays on 3 stations</b> this quarter, but your statement only pays for 9. Ask your society for a statement review. <span class="chip">CMO Regulations 2020, reg. 22</span></div>
-        <div class="msg me">Na hii contract ya label iko sawa?</div>
-        <div class="msg ai">Clause 7 hands over your rights &ldquo;in perpetuity&rdquo;. Ask for a time limit before you sign. <span class="chip">Copyright Act s.33</span></div>
-        <div class="draft">Draft statement-review request ready <em>sent to a legal reviewer</em></div>
+      <div class="card step3">
+        <span class="step3-n">2</span>
+        <h3>What The Guide Reads</h3>
+        <ul class="ticks">
+          <li>Kenya&rsquo;s Copyright Act and the collecting-society regulations</li>
+          <li>The latest KECOBO notices and court rulings</li>
+          <li>Your plays on nearly 80 radio stations</li>
+        </ul>
       </div>
-      <div class="pane feed">
-        <p class="pane-h"><span class="dot live"></span>What the guide is watching<span class="ex">Example</span></p>
-        <p class="lbl">Radio, tracked in parallel</p>
-        <div class="station"><span class="eq"><i></i><i></i><i></i></span>Mfano FM <em>Pole Pole Love &middot; 08:14</em></div>
-        <div class="station"><span class="eq"><i></i><i></i><i></i></span>Demo Radio Nairobi <em>listening</em></div>
-        <div class="station"><span class="eq"><i></i><i></i><i></i></span>Sauti ya Mfano <em>listening</em></div>
-        <div class="station more">+ 76 more stations</div>
-        <p class="lbl">Regulator and society notices</p>
-        <div class="notice"><b>KECOBO</b> &middot; 1 Jul 2026<span>KAMP licence suspended for 90 days</span></div>
-        <div class="notice"><b>KECOBO</b> &middot; Jul 2026<span>PAVRISK to collect KAMP&rsquo;s royalties in the interim</span></div>
-        <div class="notice"><b>Copyright Tribunal</b> &middot; Aug 2026<span>KAMP&rsquo;s appeal against the suspension dismissed</span></div>
+      <div class="card step3">
+        <span class="step3-n">3</span>
+        <h3>What You Get</h3>
+        <ul class="ticks">
+          <li>A plain answer, with a source on every point</li>
+          <li>Your plays compared with what you were paid</li>
+          <li>A ready claim, checked by a legal reviewer</li>
+        </ul>
       </div>
     </div>
-    <p class="note">Amani K., the songs and the three stations shown are fictitious. The notices are real: KECOBO decisions reported by Citizen Digital, Kenyans.co.ke and The Standard, July&ndash;August 2026.</p>
+    <p class="viz-note" style="margin-top:1rem">Example with a fictitious artist. English shown; also in Kiswahili and Sheng.</p>
   </div>
 </section>
 <section class="alt" id="safeguards">
