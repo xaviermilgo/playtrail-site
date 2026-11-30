@@ -26,7 +26,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&display=swap">
-<link rel="stylesheet" href="/assets/styles.css?v=cb18184e">
+<link rel="stylesheet" href="/assets/styles.css?v=fd2f67bc">
 <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
@@ -57,7 +57,9 @@
       <p class="status">For musicians in Nairobi &middot; Letter of intent from Nairobi City County&rsquo;s Directorate of ICT</p>
     </div>
     <figure class="explainer">
-      <video autoplay muted loop playsinline preload="metadata" poster="/assets/explainer-poster.jpg" width="1280" height="880" aria-label="How it works, in six steps, with a fictitious artist: your song plays on the radio; we recognise it and log the play as evidence; we listen live, on dozens of stations at once, and count every play; you ask the guide about your rights in Sheng, Kiswahili or English; it checks your royalty statement against your plays and finds 6 plays missing; it drafts your claim, which a legal reviewer checks before you send it to your society or KECOBO.">
+      <video autoplay muted loop playsinline preload="metadata" poster="/assets/explainer-poster.jpg" data-phone-poster="/assets/explainer-phone-poster.jpg" width="1280" height="880" aria-label="How it works, in six steps, with a fictitious artist: your song plays on the radio; we recognise it and log the play as evidence; we listen live, on dozens of stations at once, and count every play; you ask the guide about your rights in Sheng, Kiswahili or English; it checks your royalty statement against your plays and finds 6 plays missing; it drafts your claim, which a legal reviewer checks before you send it to your society or KECOBO.">
+        <source src="/assets/explainer-phone.webm" type="video/webm" media="(max-width: 43.99rem)">
+        <source src="/assets/explainer-phone.mp4" type="video/mp4" media="(max-width: 43.99rem)">
         <source src="/assets/explainer.webm" type="video/webm">
         <source src="/assets/explainer.mp4" type="video/mp4">
       </video>
@@ -166,7 +168,9 @@
       <p class="viz-note">Example with a fictitious artist. English shown; also in Kiswahili and Sheng.</p>
     </div>
     <figure class="phone">
-      <video autoplay muted loop playsinline preload="metadata" poster="/assets/solution-poster.jpg" width="720" height="1560" aria-label="An example conversation: the artist asks whether they are paid for every play; the agent asks for their royalty statement, finds 15 plays on 3 stations against 9 paid, cites the regulations and the latest KECOBO ruling, and drafts a statement review request that a legal reviewer checks before it is sent. Example with a fictitious artist.">
+      <video autoplay muted loop playsinline preload="metadata" poster="/assets/solution-poster.jpg" data-phone-poster="/assets/solution-phone-poster.jpg" width="720" height="1560" aria-label="An example conversation: the artist asks whether they are paid for every play; the agent asks for their royalty statement, finds 15 plays on 3 stations against 9 paid, cites the regulations and the latest KECOBO ruling, and drafts a statement review request that a legal reviewer checks before it is sent. Example with a fictitious artist.">
+        <source src="/assets/solution-phone.webm" type="video/webm" media="(max-width: 43.99rem)">
+        <source src="/assets/solution-phone.mp4" type="video/mp4" media="(max-width: 43.99rem)">
         <source src="/assets/solution.webm" type="video/webm">
         <source src="/assets/solution.mp4" type="video/mp4">
       </video>
@@ -227,8 +231,10 @@ h.querySelectorAll('.nav a').forEach(function(a){a.addEventListener('click',func
 document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});})();
 </script>
 <script>
-/* every looping video gets Restart and Pause under it */
-(function(){document.querySelectorAll('figure video[loop]').forEach(function(v){
+/* every looping video gets Restart and Pause under it; phones get the phone cut's poster to match its phone-only source */
+(function(){var phone=window.matchMedia&&matchMedia('(max-width: 43.99rem)').matches;
+document.querySelectorAll('figure video[loop]').forEach(function(v){
+if(phone&&v.dataset.phonePoster)v.poster=v.dataset.phonePoster;
 var d=document.createElement('div');d.className='vctl';
 d.innerHTML='<button type="button" class="vbtn" data-a="r"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3 8a5 5 0 1 0 1.5-3.6M3 2.5v2.8h2.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Restart</button><button type="button" class="vbtn" data-a="p" aria-pressed="false">Pause</button>';
 v.insertAdjacentElement('afterend',d);

@@ -26,7 +26,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&display=swap">
-<link rel="stylesheet" href="/assets/styles.css?v=cb18184e">
+<link rel="stylesheet" href="/assets/styles.css?v=fd2f67bc">
 <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
@@ -104,8 +104,10 @@ h.querySelectorAll('.nav a').forEach(function(a){a.addEventListener('click',func
 document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});})();
 </script>
 <script>
-/* every looping video gets Restart and Pause under it */
-(function(){document.querySelectorAll('figure video[loop]').forEach(function(v){
+/* every looping video gets Restart and Pause under it; phones get the phone cut's poster to match its phone-only source */
+(function(){var phone=window.matchMedia&&matchMedia('(max-width: 43.99rem)').matches;
+document.querySelectorAll('figure video[loop]').forEach(function(v){
+if(phone&&v.dataset.phonePoster)v.poster=v.dataset.phonePoster;
 var d=document.createElement('div');d.className='vctl';
 d.innerHTML='<button type="button" class="vbtn" data-a="r"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3 8a5 5 0 1 0 1.5-3.6M3 2.5v2.8h2.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Restart</button><button type="button" class="vbtn" data-a="p" aria-pressed="false">Pause</button>';
 v.insertAdjacentElement('afterend',d);
