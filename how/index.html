@@ -26,7 +26,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&display=swap">
-<link rel="stylesheet" href="/assets/styles.css?v=efcc0c49">
+<link rel="stylesheet" href="/assets/styles.css?v=cb18184e">
 <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
@@ -246,6 +246,18 @@ function set(o){h.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b
 b.addEventListener('click',function(){set(!h.classList.contains('open'))});
 h.querySelectorAll('.nav a').forEach(function(a){a.addEventListener('click',function(){set(false)})});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});})();
+</script>
+<script>
+/* every looping video gets Restart and Pause under it */
+(function(){document.querySelectorAll('figure video[loop]').forEach(function(v){
+var d=document.createElement('div');d.className='vctl';
+d.innerHTML='<button type="button" class="vbtn" data-a="r"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3 8a5 5 0 1 0 1.5-3.6M3 2.5v2.8h2.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Restart</button><button type="button" class="vbtn" data-a="p" aria-pressed="false">Pause</button>';
+v.insertAdjacentElement('afterend',d);
+var p=d.querySelector('[data-a="p"]');
+function sync(){var on=!v.paused;p.textContent=on?'Pause':'Play';p.setAttribute('aria-pressed',String(!on))}
+d.querySelector('[data-a="r"]').addEventListener('click',function(){v.currentTime=0;var r=v.play();if(r&&r.catch)r.catch(function(){})});
+p.addEventListener('click',function(){if(v.paused){var r=v.play();if(r&&r.catch)r.catch(function(){})}else v.pause()});
+v.addEventListener('play',sync);v.addEventListener('pause',sync);sync();});})();
 </script>
 </body>
 </html>
